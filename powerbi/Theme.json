@@ -1,0 +1,28 @@
+{
+  "name": "Mega Superstore | Executive Midnight",
+  "dataColors": ["#4DA3FF", "#22C7A9", "#F5B942", "#A78BFA", "#F07178", "#5BC0EB", "#8CCB9B", "#F29E74"],
+  "background": "#0B1220",
+  "foreground": "#E8EEF7",
+  "tableAccent": "#4DA3FF",
+  "good": "#22C7A9",
+  "neutral": "#F5B942",
+  "bad": "#F07178",
+  "maximum": "#22C7A9",
+  "center": "#F5B942",
+  "minimum": "#F07178",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "show": true, "fontFace": "Aptos Display", "fontSize": 12, "color": { "solid": { "color": "#E8EEF7" } } }],
+        "labels": [{ "fontFace": "Aptos", "color": { "solid": { "color": "#C4CEDD" } } }],
+        "background": [{ "color": { "solid": { "color": "#111C2E" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#26364D" } }, "radius": 8 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0B1220" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
